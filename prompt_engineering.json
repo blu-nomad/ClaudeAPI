@@ -1,0 +1,49 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "72 kg",
+      "goal": "Build sustained energy for marathon training with a high-carbohydrate, calorie-sufficient 1-day meal plan (approx. 3,200 kcal)",
+      "Dietary restrictions": "Strictly vegan (no meat, fish, dairy, eggs, honey, or other animal-derived ingredients)"
+    },
+    "solution_criteria": [
+      "Meal plan contains no animal products (meat, fish, dairy, eggs, honey)",
+      "Daily plan provides approximately 3,000-3,500 kcal with carbohydrates as the largest macronutrient",
+      "Plan is compact and concise, organized as a single day's meals and snacks"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing a vegan endurance athlete training for a marathon, with a high-carbohydrate requirement and a plan that must avoid all animal products while meeting elevated daily calorie needs"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "82",
+      "goal": "Muscle gain as a strength athlete in a lean bulk phase: daily protein target of 180 g, calorie surplus above maintenance, and every meal must be preparable in 15 minutes or less",
+      "Dietary restrictions": "Lactose intolerant; no shellfish"
+    },
+    "solution_criteria": [
+      "Provides a single-day meal plan with compact, concise meal listings",
+      "Total daily protein is approximately 180 g",
+      "Total daily calories exceed estimated maintenance for the athlete",
+      "Every meal is feasible within 15 minutes of cooking time and avoids lactose and shellfish"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing a strength athlete in a muscle-gain phase, with a specified daily protein target (e.g., 180g), a calorie surplus, and meals that fit a limited cooking time of 15 minutes per meal"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175 cm",
+      "weight": "70 kg",
+      "goal": "Create a compact one-day meal plan for a wrestler on a weight-cut schedule to reach the 65 kg weight class for a competition the next morning, while keeping energy and hydration adequate. Budget is limited to about $10 per day.",
+      "Dietary restrictions": "Tree-nut allergy (avoid all tree nuts and nut-derived ingredients). On competition day, avoid high-sodium and high-fiber foods."
+    },
+    "solution_criteria": [
+      "Provides a concise one-day meal plan with a small number of meals and snacks",
+      "Excludes all tree nuts and nut-derived ingredients",
+      "Avoids high-sodium and high-fiber foods in the competition-day portion of the plan",
+      "Includes specific hydration guidance and keeps the plan within the stated budget"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing a wrestler on a weight-cut schedule with a tree-nut allergy and a limited budget, where the plan must stay compact, hydrate appropriately, and avoid high-sodium or high-fiber foods on competition day"
+  }
+]
