@@ -3,47 +3,47 @@
     "prompt_inputs": {
       "height": "180 cm",
       "weight": "72 kg",
-      "goal": "Build sustained energy for marathon training with a high-carbohydrate, calorie-sufficient 1-day meal plan (approx. 3,200 kcal)",
-      "Dietary restrictions": "Strictly vegan (no meat, fish, dairy, eggs, honey, or other animal-derived ingredients)"
+      "goal": "Complete a 42 km marathon race with an early 6:00 AM start; requires high-carbohydrate fueling and a pre-race breakfast timed about 2-3 hours before the start",
+      "Dietary restrictions": "Strictly vegan (no meat, fish, dairy, eggs, honey, or gelatin); plant-based protein sources only"
     },
     "solution_criteria": [
-      "Meal plan contains no animal products (meat, fish, dairy, eggs, honey)",
-      "Daily plan provides approximately 3,000-3,500 kcal with carbohydrates as the largest macronutrient",
-      "Plan is compact and concise, organized as a single day's meals and snacks"
+      "Provides a single-day meal plan that is fully vegan, with no animal-derived ingredients",
+      "Emphasizes high-carbohydrate meals and includes plant-based protein sources",
+      "Includes a pre-race breakfast scheduled 2-3 hours before the 6:00 AM start"
     ],
     "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
-    "scenario": "Testing a vegan endurance athlete training for a marathon, with a high-carbohydrate requirement and a plan that must avoid all animal products while meeting elevated daily calorie needs"
+    "scenario": "Testing a vegan marathon runner preparing for a 42km race, requiring high-carbohydrate meals, plant-based protein sources, and a pre-race breakfast timed around an early start"
   },
   {
     "prompt_inputs": {
-      "height": "180",
-      "weight": "82",
-      "goal": "Muscle gain as a strength athlete in a lean bulk phase: daily protein target of 180 g, calorie surplus above maintenance, and every meal must be preparable in 15 minutes or less",
-      "Dietary restrictions": "Lactose intolerant; no shellfish"
+      "height": "178 cm",
+      "weight": "93 kg",
+      "goal": "Cut to the 83 kg powerlifting weight class in about 2 weeks while preserving strength. Target 2,100 kcal/day with at least 190 g protein, and keep sodium under 2,000 mg/day. Provide a compact 1-day meal plan.",
+      "Dietary restrictions": "Lactose intolerant (no dairy). No shellfish. No added sugar."
     },
     "solution_criteria": [
-      "Provides a single-day meal plan with compact, concise meal listings",
-      "Total daily protein is approximately 180 g",
-      "Total daily calories exceed estimated maintenance for the athlete",
-      "Every meal is feasible within 15 minutes of cooking time and avoids lactose and shellfish"
+      "Plan contains a single day of meals (breakfast, lunch, dinner, and snacks) in a compact format",
+      "Total daily calories stay at or under 2,100 kcal and total protein is at least 190 g",
+      "Total daily sodium is under 2,000 mg",
+      "Every food item lists a specific portion quantity (e.g., grams, ounces, or cups) and contains no dairy or shellfish"
     ],
     "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
-    "scenario": "Testing a strength athlete in a muscle-gain phase, with a specified daily protein target (e.g., 180g), a calorie surplus, and meals that fit a limited cooking time of 15 minutes per meal"
+    "scenario": "Testing a strength-focused powerlifter in a weight-cut phase with a tight calorie budget, requiring high protein, controlled sodium, and portion-specific quantities"
   },
   {
     "prompt_inputs": {
       "height": "175 cm",
-      "weight": "70 kg",
-      "goal": "Create a compact one-day meal plan for a wrestler on a weight-cut schedule to reach the 65 kg weight class for a competition the next morning, while keeping energy and hydration adequate. Budget is limited to about $10 per day.",
-      "Dietary restrictions": "Tree-nut allergy (avoid all tree nuts and nut-derived ingredients). On competition day, avoid high-sodium and high-fiber foods."
+      "weight": "62 kg",
+      "goal": "Fuel two daily swim training sessions, support muscle recovery, and maintain energy through the school day",
+      "Dietary restrictions": "Severe nut allergy (no tree nuts, peanuts, or nut-derived ingredients such as nut butters or nut oils); limited cooking time, so meals must be packable for school and quick to prepare"
     },
     "solution_criteria": [
-      "Provides a concise one-day meal plan with a small number of meals and snacks",
-      "Excludes all tree nuts and nut-derived ingredients",
-      "Avoids high-sodium and high-fiber foods in the competition-day portion of the plan",
-      "Includes specific hydration guidance and keeps the plan within the stated budget"
+      "Contains no tree nuts, peanuts, or nut-derived ingredients",
+      "Meals are portable for school and require 15 minutes or less of preparation",
+      "Provides a stated daily calorie total and macronutrient split appropriate for a 62 kg teen swimmer training twice daily",
+      "Includes fueling meals or snacks before and after both training sessions"
     ],
     "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
-    "scenario": "Testing a wrestler on a weight-cut schedule with a tree-nut allergy and a limited budget, where the plan must stay compact, hydrate appropriately, and avoid high-sodium or high-fiber foods on competition day"
+    "scenario": "Testing a teenage competitive swimmer with a nut allergy and limited cooking time, requiring school-friendly packed meals that meet energy needs across two training sessions"
   }
 ]
